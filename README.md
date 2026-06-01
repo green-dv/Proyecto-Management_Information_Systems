@@ -1,1 +1,0 @@
-# Proyecto-Management_Information_Systems
